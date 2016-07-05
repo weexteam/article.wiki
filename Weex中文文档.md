@@ -32,7 +32,7 @@
         * [扩展iOS](https://github.com/weexteam/article/issues/17)
         * [扩展Web](https://github.com/weexteam/article/issues/11)
 * [References]
-    * [自居(Bootstrap)](https://github.com/weexteam/article/issues/29)
+    * [自举(Bootstrap)](https://github.com/weexteam/article/issues/29)
     * [组件定义](https://github.com/weexteam/article/issues/31)
     * [实例API](https://github.com/weexteam/article/issues/30 )
     * [内置组件](/components/main.md)

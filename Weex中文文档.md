@@ -42,8 +42,8 @@
             * [颜色](https://github.com/weexteam/article/issues/38)
         * [公共事件](https://github.com/weexteam/article/issues/33)
         * [特殊元素](https://github.com/weexteam/article/issues/36)
-        * [div]
-        * [scroller]
+        * [div](https://github.com/weexteam/article/issues/39)
+        * [scroller](https://github.com/weexteam/article/issues/40)
         * [list]
             * [cell]
         * [text]

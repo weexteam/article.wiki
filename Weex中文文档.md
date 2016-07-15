@@ -47,10 +47,10 @@
         * [list]
             * [cell]
         * [text]
-        * [image]
-        * [input]
-        * [switch]
-        * [slider]
+        * [image](https://github.com/weexteam/article/issues/44)
+        * [input](https://github.com/weexteam/article/issues/45)
+        * [switch](https://github.com/weexteam/article/issues/46)
+        * [slider](https://github.com/weexteam/article/issues/47)
             * [indicator]
         * [video]
         * [a]

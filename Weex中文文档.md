@@ -15,7 +15,7 @@
         * [组件通讯](https://github.com/weexteam/article/issues/16)
         * [页面配置和数据](https://github.com/weexteam/article/issues/9)
     * [How-tos]
-        * [Preview In Browser]
+        * [Preview In Browser](https://github.com/weexteam/article/issues/43)
         * [Preview in Native]     
         * [Customize a native Component]
         * [Customize native APIs]
@@ -79,7 +79,7 @@
 * Service & Tools
     * [CLI]
     * [Transformer]
-    * [Playground App]
+    * [Playground App](https://github.com/weexteam/article/issues/48)
     * [Debug]
 * [FAQ]
 

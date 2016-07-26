@@ -58,8 +58,8 @@
         * [wxc-tabbar]
         * [wxc-navpage]
     * [Built-in Modules]
-        * [dom]
-        * [stream]
+        * [dom](https://github.com/weexteam/article/issues/52)
+        * [stream](https://github.com/weexteam/article/issues/53)
         * [modal]
         * [animation]
         * [webview]

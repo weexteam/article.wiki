@@ -10,7 +10,7 @@
         * [事件](https://github.com/weexteam/article/issues/15)
         * [显示控制逻辑](https://github.com/weexteam/article/issues/12)
         * [渲染控制逻辑](https://github.com/weexteam/article/issues/7)
-        * [组件封装](https://github.com/weexteam/article/issues/7)
+        * [组件封装](https://github.com/weexteam/article/issues/2)
         * [找节点](https://github.com/weexteam/article/issues/3)
         * [组件通讯](https://github.com/weexteam/article/issues/16)
         * [页面配置和数据](https://github.com/weexteam/article/issues/9)
